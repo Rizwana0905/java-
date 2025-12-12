@@ -1,0 +1,21 @@
+public class PrimitiveTypes{
+    public static void main(String[] args){
+        int num=67;
+        float f=78.90f;
+        double d=67.9870;
+        boolean value=true;
+        char letter='R';
+        long l=340978593L;
+        short s=25360;
+        byte b=367;
+
+        System.out.println("int:" + num);
+        System.out.println("float:" + f);
+        System.out.println("double:" + d);
+        System.out.println("boolean:" + value);
+        System.out.println("char:" + letter);
+        System.out.println("long:" + l);
+        System.out.println("short:" + s);
+        System.out.println("byte:" + b);
+    }
+}
